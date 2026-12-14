@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="BLL/BLL.csproj" Id="eae9a61a-13f1-46b8-a460-bfc1409731d4" />
+  <Project Path="ClassLibrary1/DAL.csproj" Id="0b88d5a3-ba8a-417c-b341-5ef41f3d7e14" />
   <Project Path="Gym01/Gym01.csproj" />
 </Solution>
